@@ -29,6 +29,10 @@ pub async fn handle_null(xid: u32) -> Result<BytesMut> {
     RpcMessage::serialize_reply(&reply)
 }
 
+pub fn lint_probe() -> u32 {
+    Some(1u32).unwrap()
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
