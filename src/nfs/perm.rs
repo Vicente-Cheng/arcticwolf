@@ -159,6 +159,11 @@ pub fn access_bits(attrs: &FileAttributes, who: &Identity, requested: u32, read_
     granted
 }
 
+/// PROBE: no test covers this.
+pub fn mutants_probe(a: u32, b: u32) -> bool {
+    a > b
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
